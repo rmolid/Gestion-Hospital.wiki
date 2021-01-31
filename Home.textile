@@ -1,0 +1,8 @@
+### ** APLICACION GESTIÓN DE HOSPITAL **
+***
+
+La presente aplicación ha sido desarrollada para el módulo Desarrollo de Interfaces de 2ºDAM.
+En dicha aplicación se gestionan 3 tipos de objetos relacionados entre si.
+Médicos, Pacientes, Centros de Salud.
+En esta wiki se describe un pequeño manual de uso de la aplicación y sus principales funcionalidades.
+***
